@@ -74,32 +74,6 @@ export function SettingsPage() {
         </div>
       </Card>
 
-      {/* Currency */}
-      <Card>
-        <h2 className="font-semibold text-slate-800 dark:text-slate-200 mb-4">Currency</h2>
-        <div className="flex items-center justify-between py-2">
-          <div>
-            <p className="text-sm font-medium text-slate-700 dark:text-slate-300">Display currency</p>
-            <p className="text-xs text-slate-400">Amounts are stored in BDT; USD uses 1 USD ≈ 110 BDT</p>
-          </div>
-          <div className="flex gap-2">
-            {(['BDT', 'USD'] as const).map((c) => (
-              <button
-                key={c}
-                onClick={() => setCurrency(c)}
-                className={[
-                  'px-4 py-2 rounded-xl text-sm font-medium transition-all',
-                  settings.currency === c
-                    ? 'bg-primary-600 text-white shadow-sm'
-                    : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700',
-                ].join(' ')}
-              >
-                {c}
-              </button>
-            ))}
-          </div>
-        </div>
-      </Card>
 
       {/* Data management */}
       <Card>
