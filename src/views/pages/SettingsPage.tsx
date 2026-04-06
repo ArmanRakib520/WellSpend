@@ -7,7 +7,7 @@ import { Card } from '../components/common/Card';
 import { Button } from '../components/common/Button';
 
 export function SettingsPage() {
-  const { settings, toggleTheme, setCurrency, exportData, importData } = useAppStore();
+  const { settings, toggleTheme, exportData, importData } = useAppStore();
   const [importError, setImportError] = useState('');
   const [importSuccess, setImportSuccess] = useState(false);
   const [clearConfirm, setClearConfirm] = useState(false);
