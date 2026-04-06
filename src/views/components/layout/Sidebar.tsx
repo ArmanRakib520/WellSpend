@@ -5,7 +5,7 @@ import {
   Activity,
   Settings,
   X,
-  TrendingUp,
+  // TrendingUp,
   CircleDollarSign,
   HandCoins,
 } from 'lucide-react';
@@ -21,7 +21,7 @@ const navItems = [
   { to: '/costs',    label: 'Expenses',     icon: Wallet },
   { to: '/loans',    label: 'Loans',        icon: HandCoins },
   { to: '/bmi',      label: 'BMI',          icon: Activity },
-  { to: '/insights', label: 'Insights',     icon: TrendingUp },
+  // { to: '/insights', label: 'Insights',     icon: TrendingUp },
   { to: '/settings', label: 'Settings',     icon: Settings },
 ];
 
